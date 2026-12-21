@@ -7,6 +7,11 @@
   <br/>with an obsession for clean architecture, strong typing and tests that actually catch bugs.
 </p>
 
+<p align="center">
+  Based in Galicia, Spain. Lately I focus on <b>Next.js performance</b> and <b>Node.js memory leaks</b> in production,
+  <br/>and I build open source tools to measure them.
+</p>
+
 <p></p>
 
 
@@ -61,9 +66,12 @@
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
-### 🚀 Featured project
+### 🚀 Featured projects
 
-**[the-last-dance](https://github.com/xabierlameiro/the-last-dance)** — my personal website: a blog plus a set of developer tools, built with Next.js and TypeScript. Live at **[xabierlameiro.com](https://xabierlameiro.com)**.
+- **[next-leak](https://github.com/xabierlameiro/next-leak)**: CLI and GitHub Action that finds memory leaks in Next.js apps, route by route, and points to the source file.
+- **[next-coverage](https://github.com/xabierlameiro/next-coverage)**: reports which Next.js App Router APIs a project uses and which it could use.
+- **[env-typegen](https://github.com/xabierlameiro/env-typegen)**: generates TypeScript types, Zod schemas and t3-env config from `.env.example`.
+- **[the-last-dance](https://github.com/xabierlameiro/the-last-dance)**: my personal website, a blog plus a set of developer tools, built with Next.js and TypeScript. Live at **[xabierlameiro.com](https://xabierlameiro.com)**.
 
 ### 📊 GitHub in numbers
 
